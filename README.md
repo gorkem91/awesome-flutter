@@ -617,7 +617,7 @@ This section contains libraries that take an experimental or unorthodox approach
 - [Spotube](https://github.com/KRTirtho/spotube) - Open source Spotify client for desktop and mobile by [Kingkor Roy Tirtho](https://github.com/KRTirtho).
 
 ### Top
-
+- [Myvia: Vision AI](https://github.com/gorkem91/myvia) - Image analysis with Gemini 2.0 and Riverpod architecture by [Gorkem Demir](https://github.com/gorkem91).
 - [Flutter Team Samples](https://github.com/flutter/samples) [18613⭐] - Collection of examples (including maps, json, Material and Cupertino) by the [Flutter team](https://github.com/orgs/flutter/people).
 - [Flutter Common Widgets](https://github.com/alibaba/flutter-common-widgets-app) [23710⭐] - Collection of official widgets demos & docs in chinese to help developers learn quickly by [Alibaba Auction Frontend Team](https://github.com/alibaba-paimai-frontend).
 - [Meme Chat](https://github.com/efortuna/memechat) [543⭐] - Chat app on Flutter, using Firebase, Google Sign In, and device camera integration by a team of Googlers.
